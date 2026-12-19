@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+rerun/
+fixtures-source/
+.DS_Store
